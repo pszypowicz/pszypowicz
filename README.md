@@ -1,8 +1,8 @@
 Hey, thanks for stopping by.
 
-I work as a cloud engineer and architect. When I spot something broken, at work or at home, I find it hard to leave it alone until I have fixed it.
+I work as a cloud engineer and architect. At work or at home, I find it hard to walk away from something broken until I understand it and can put it back together.
 
-I'm a terminal lover, and I enjoy home automation enough that I went and got certified by both Ampio and KNX. Most of the projects below came out of those two interests and out of making my Mac fit the way I work.
+Outside of work, my hobbies are home automation, language learning, and travel. I enjoy home automation enough that I went and got certified by both [Ampio](https://ampio.com) and [KNX](https://www.knx.org). Most of the projects below came out of that and out of making my Mac fit the way I work.
 
 ## Things I made
 
