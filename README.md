@@ -82,4 +82,4 @@ These are projects I've sent pull requests to, and each link opens the list of m
 ## Elsewhere
 
 - [blog.szypowi.cz](https://blog.szypowi.cz) - posts about problems I ran into and kept digging at.
-- [LinkedIn](https://linkedin.com/in/przemyslaw-szypowicz)
+- [LinkedIn](https://linkedin.com/in/pszypowicz)
