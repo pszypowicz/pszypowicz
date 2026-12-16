@@ -1,6 +1,6 @@
 Hey, thanks for stopping by.
 
-I work as a Cloud Architect and Lead Platform Engineer. At work or at home, I find it hard to walk away from something broken until I understand it and can put it back together.
+I work as a Cloud Architect and Platform Engineer. At work or at home, I find it hard to walk away from something broken until I understand it and can put it back together.
 
 Outside of work, my hobbies are home automation, language learning, and travel. I enjoy home automation enough that I went and got certified by both [Ampio](https://ampio.com) and [KNX](https://www.knx.org). Most of the projects below came out of that and out of making my Mac fit the way I work.
 
